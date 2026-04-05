@@ -1,0 +1,8 @@
+langchain
+langchain-community
+pandas
+openpyxl
+chromadb
+sentence-transformers
+python-dotenv
+tqdm

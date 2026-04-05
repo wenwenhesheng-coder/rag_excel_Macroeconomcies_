@@ -1,0 +1,10 @@
+# 必须忽略的 Python 虚拟环境和缓存（绝对不能上传）
+.venv/
+__pycache__/
+*.pyc
+
+# IDE 自动生成的配置文件
+.idea/
+.vscode/
+
+# （注意：由于你需要上传数据，这里不再忽略 data、faiss_index 和 json 文件）
